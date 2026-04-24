@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.baranlogger.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PacketHandlerMixin",
+    "ClientConnectionMixin",
+    "PlayerEntityMixin"
+  ],
+  "client": [
+    "GameRendererMixin",
+    "InGameHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

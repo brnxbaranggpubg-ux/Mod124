@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "baranlogger",
+  "version": "${version}",
+  "name": "Baran Logger",
+  "description": "Advanced Packet Logger & Player Tracker - Baran'ın Özel Modülü",
+  "authors": [
+    "Baran"
+  ],
+  "contact": {
+    "homepage": "https://github.com/baran/baran-logger",
+    "sources": "https://github.com/baran/baran-logger"
+  },
+  "license": "MIT",
+  "icon": "assets/baranlogger/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.baranlogger.BaranLoggerMod"
+    ]
+  },
+  "mixins": [
+    "baranlogger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "meteor-client": "*"
+  }
+}
